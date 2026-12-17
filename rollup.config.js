@@ -8,7 +8,7 @@ import copy from 'rollup-plugin-copy';
 
 
 export default {
-    input: 'src/celled.ts',
+    input: 'src/celled.runtime.ts',
     output: [
         { file: 'dist/celled.js', format: 'umd', name: 'CellEd', sourcemap: true },
         { file: 'dist/celled.min.js', format: 'umd', name: 'CellEd', sourcemap: true, plugins: [terser()] },
